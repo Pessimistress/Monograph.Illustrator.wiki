@@ -5,7 +5,7 @@ In Illustrator, open the extension by selecting *Window > Monograph*.
 There are 3 buttons: 
 - **Name** with an object or a layer selected, open the [Rename GUI](Object-Names).
 - **Visibility** with one or more objects selected, open the [Visibility Tool](Visibility-Tool).
-- **Export** export the current Illustrator file to prototype.
+- **Export** adjust [export settings](Export-Settings) and export the current Illustrator file to prototype.
 
 ##### Extensions
 
