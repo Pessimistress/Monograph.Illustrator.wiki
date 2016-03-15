@@ -8,7 +8,7 @@ With an object selected, click on the *Name* button on the Monograph panel.
 ![Rename GUI](images/name_gui.png)
 
 + **Object id**
-    - An object does not have to have an id. Id is only required if this object needs animation, or is referenced by an [action](Actions).   
+    - An object does not have to have an id. Id is only required if this object needs animation, or is referenced by an [action](../../Monograph/wiki/Actions).   
     - Ids can NOT include these characters: at(@), space( ), period(.) forward slash(/), or double quote(").
 + **Button**
     - Only buttons can receive focus and other user input. 
@@ -16,11 +16,11 @@ With an object selected, click on the *Name* button on the Monograph panel.
     - A *pivot* button steals focus from other buttons in the same row/column in directional navigation. See [Focus Management](../../Monograph/wiki/Focus-Management) for explanation. 
 + **State**
     - When multiple objects share the same id, state is used to determine which one is rendered. 
-    - For example, an object with *hover* state checked is not visible until its containing button is being hovered by mouse. See [States](States) for a full list of states you can target.
+    - For example, an object with *hover* state checked is not visible until its containing button is being hovered by mouse. See [States](../../Monograph/wiki/States) for a full list of states you can target.
 + **Triggers**
     - A *trigger* is an event from user input, e.g. key press, mouse click. 
     - One or more *actions* can be associated with a trigger. When the event happens, associated actions will be executed. 
-    - See [Triggers](Triggers) and [Actions](Actions) for what you can do.  
+    - See [Triggers](../../Monograph/wiki/Triggers) and [Actions](../../Monograph/wiki/Actions) for what you can do.  
 
 ### Object Names In The Layers Panel
 
