@@ -7,6 +7,7 @@ Illustrator UI
 [Artboard Names](Artboard-Names)  
 [Export Settings](Export-Settings)  
 [Visibility Tool](Visibility-Tool)  
+[Debug Mode](Debug-Mode)  
 
 Features & Behaviors  
 [Supported Illustrator Elements](Supported-Illustrator-Elements)  
