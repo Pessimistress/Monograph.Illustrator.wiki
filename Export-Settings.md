@@ -4,7 +4,9 @@
     Name of the output folder. \* represents the name of the Illustrator file.
 - **Images**   
     + **Export Images**  
-        Exporting images to PNG in Illustrator takes a painfully long time if you have a big file. If you are just testing small tweaks, check this box to make export MUCH faster. Images that are already exported in previous sessions will remain available, just not updated.  
+        Exporting images in Illustrator may take a long time if you have a big file. If you are just testing small tweaks, check this box to make export MUCH faster. Images that are already exported in previous sessions will remain available, just not updated.  
+    + **Format**   
+        JPEG is generally faster than PNG.
     + **Scale**   
         In percentage relative to its pixel dimensions in Illustrator. Default is 100%.
 - **Transition**   
