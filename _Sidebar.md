@@ -1,5 +1,5 @@
 [Home](../wiki)  
-[Compatibility](../../Monograph/wiki/Compatibility)
+[Compatibility](Compatibility)
 
 Illustrator UI  
 [Monograph Panel](Monograph-Panel)  
