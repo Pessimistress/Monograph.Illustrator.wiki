@@ -1,5 +1,5 @@
 [Home](../wiki)  
-[Compatibility](Compatibility)
+[Compatibility](../../Monograph/wiki/Compatibility)
 
 Illustrator UI  
 [Monograph Panel](Monograph-Panel)  
@@ -9,6 +9,7 @@ Illustrator UI
 [Visibility Tool](Visibility-Tool)  
 
 Features & Behaviors  
+[Supported Illustrator Elements](Supported-Illustrator-Elements)  
 [States](../../Monograph/wiki/States)  
 [Triggers](../../Monograph/wiki/Triggers)  
 [Actions](../../Monograph/wiki/Actions)  
